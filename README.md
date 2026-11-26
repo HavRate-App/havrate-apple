@@ -1,5 +1,7 @@
 # 哈夫币折算器 (HavRate Apple)
 
+**平台版本**：iOS / iPadOS / macOS（当前仓库） ｜ [Android (havrate-android)](https://github.com/HavRate-App/havrate-android)
+
 一款基于 **Swift + SwiftUI** 开发的 **iOS / iPadOS / macOS** 原生离线工具应用，用于快速完成哈夫币与人民币金额折算、账号资产配置记录以及一键生成结构化交易备注。
 
 > 所有折算均在本机离线完成，**不联网、不追踪、不收集任何个人数据**（已内置 `PrivacyInfo.xcprivacy` 隐私清单）；历史记录与偏好设置仅保存在本机 `UserDefaults`。
@@ -85,3 +87,9 @@ cd havrate-apple
 
 - 本应用为纯本地离线工具，不收集、不上传任何用户数据。
 - 内置皮肤列表与计价选项仅作辅助记录参考，可根据实际行情自定义单价与比例。
+
+---
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
